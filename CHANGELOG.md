@@ -5,6 +5,12 @@
 
 ## [Unreleased]
 
+### Security
+
+- Pillow の下限を 10.0 から 13.0 に引き上げた。12.3.0 以下の脆弱性
+  （[GHSA-8g5g-8vmr-9782](https://github.com/advisories/GHSA-8g5g-8vmr-9782) など）がある版が
+  インストールされないようにする
+
 ## [0.1.2] - 2026-08-30
 
 ### Fixed
